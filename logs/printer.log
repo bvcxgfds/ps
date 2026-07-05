@@ -1,0 +1,121 @@
+2026-07-05 09:24:45,702 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 09:24:45,702 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:24:45,712 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:24:45,712 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:24:45,712 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:24:45,712 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:24:45,718 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer Ready: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 09:24:45,718 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T03:54:45.718878+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'Ready'}
+2026-07-05 09:25:38,795 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 09:25:38,795 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 09:35:42,798 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 09:35:42,804 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:35:42,805 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:35:42,805 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:35:42,805 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:35:42,806 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 09:35:42,810 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer Unknown: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 09:35:42,811 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T04:05:42.811024+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'Unknown'}
+2026-07-05 09:36:03,492 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 09:36:03,492 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 10:51:44,096 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 10:51:46,016 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:51:46,016 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:51:46,016 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:51:46,018 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:51:46,018 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:51:47,264 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:51:47,264 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:21:47.264773+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'DISCONNECTED'}
+2026-07-05 10:53:18,501 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer OFFLINE: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:53:18,501 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:23:18.501380+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'OFFLINE'}
+2026-07-05 10:53:36,011 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 10:53:36,011 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 10:54:03,746 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:05,003 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:54:06,165 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:54:06,165 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:24:06.165843+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'DISCONNECTED'}
+2026-07-05 10:56:04,646 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer OFFLINE: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:56:04,646 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:26:04.646320+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'OFFLINE'}
+2026-07-05 10:56:41,785 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 10:56:41,785 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 10:56:53,114 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:54,402 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 10:56:55,564 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:56:55,564 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:26:55.564831+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'DISCONNECTED'}
+2026-07-05 10:57:53,724 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer OFFLINE: Samsung M332x 382x 402x Series (USB002)
+2026-07-05 10:57:53,726 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:27:53.726524+00:00', 'printer': 'Samsung M332x 382x 402x Series (USB002)', 'status': 'OFFLINE'}
+2026-07-05 11:05:38,380 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 11:05:39,943 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 11:05:47,001 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:48,538 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:05:49,977 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:05:49,977 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:35:49.977804+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:09:47,442 | INFO | QueueMonitor | printezy.printer_service | Queue event JOB_CREATED: {'owner': 'Hari Singh', 'pages': 0, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Spooling'}
+2026-07-05 11:09:47,442 | INFO | QueueMonitor | printezy.printer_service | Backend request: {'event': 'JOB_CREATED', 'time': '2026-07-05T05:39:47.442459+00:00', 'owner': 'Hari Singh', 'pages': 0, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Spooling'}
+2026-07-05 11:09:47,442 | INFO | QueueMonitor | printezy.printer_service | Queue event JOB_SPOOLING: {'owner': 'Hari Singh', 'pages': 0, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Spooling'}
+2026-07-05 11:09:47,442 | INFO | QueueMonitor | printezy.printer_service | Backend request: {'event': 'JOB_SPOOLING', 'time': '2026-07-05T05:39:47.442459+00:00', 'owner': 'Hari Singh', 'pages': 0, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Spooling'}
+2026-07-05 11:09:48,453 | INFO | QueueMonitor | printezy.printer_service | Queue event JOB_PRINTING: {'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:48,455 | INFO | QueueMonitor | printezy.printer_service | Backend request: {'event': 'JOB_PRINTING', 'time': '2026-07-05T05:39:48.455269+00:00', 'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:49,004 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer PRINTING: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:09:49,004 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:39:49.004058+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'PRINTING'}
+2026-07-05 11:09:49,461 | INFO | QueueMonitor | printezy.printer_service | Queue event JOB_COMPLETED: {'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:49,461 | INFO | QueueMonitor | printezy.printer_service | Backend request: {'event': 'JOB_COMPLETED', 'time': '2026-07-05T05:39:49.461650+00:00', 'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:49,461 | INFO | QueueMonitor | printezy.printer_service | Queue event JOB_REMOVED: {'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:49,461 | INFO | QueueMonitor | printezy.printer_service | Backend request: {'event': 'JOB_REMOVED', 'time': '2026-07-05T05:39:49.461650+00:00', 'owner': 'Hari Singh', 'pages': 1, 'submitted_time': pywintypes.datetime(2026, 7, 5, 5, 39, 46, 715000, tzinfo=TimeZoneInfo('GMT Standard Time', True)), 'jobId': 4, 'documentName': 'print_single (9).pdf', 'submittedTime': '2026-07-05T05:39:46.715000+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'currentStatus': 'Printing'}
+2026-07-05 11:09:55,526 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:09:55,526 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:39:55.526099+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:11:07,273 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:11:07,273 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:41:07.273510+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 11:12:50,035 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:12:50,035 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:42:50.035611+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:14:39,442 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:14:39,442 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:44:39.442072+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 11:15:27,133 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 11:15:27,133 | INFO | MainThread | printezy.printer_service | Application stop
+2026-07-05 11:15:35,772 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:37,004 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:15:38,109 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:15:38,109 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:45:38.109131+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 11:15:50,657 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer OFFLINE: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:15:50,657 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:45:50.657416+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'OFFLINE'}
+2026-07-05 11:15:57,026 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:15:57,028 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T05:45:57.028769+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:40:46,232 | INFO | MainThread | printezy.printer_service | Application start
+2026-07-05 11:40:48,178 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:48,178 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:48,178 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:48,180 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:48,180 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:48,180 | INFO | MainThread | printezy.printer_service | Printer detected
+2026-07-05 11:40:49,423 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:40:49,423 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T06:10:49.423998+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 11:41:38,427 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:41:38,427 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T06:11:38.427804+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:41:50,522 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:41:50,522 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T06:11:50.522405+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 11:49:21,475 | INFO | PrinterStatusMonitor | printezy.printer_service | Printer READY: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:49:21,475 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T06:19:21.475765+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'READY'}
+2026-07-05 11:49:39,326 | WARNING | PrinterStatusMonitor | printezy.printer_service | Printer DISCONNECTED: HP LaserJet Pro MFP M125-M126 PCLmS
+2026-07-05 11:49:39,326 | INFO | PrinterStatusMonitor | printezy.printer_service | Backend request: {'event': 'PRINTER_STATUS_CHANGED', 'time': '2026-07-05T06:19:39.326719+00:00', 'printer': 'HP LaserJet Pro MFP M125-M126 PCLmS', 'status': 'DISCONNECTED'}
+2026-07-05 12:19:55,596 | INFO | MainThread | printezy.printer_service | Stop signal received: 2
+2026-07-05 12:19:55,596 | INFO | MainThread | printezy.printer_service | Application stop
